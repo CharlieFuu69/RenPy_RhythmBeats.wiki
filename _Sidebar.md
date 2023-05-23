@@ -11,6 +11,16 @@
 [section-02_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2#2-requisitos-m%C3%ADnimos-de-renpy-rhythmbeats
 [section-02_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2#3-consideraciones-de-rendimiento-de-renpy-rhythmbeats
 
+<!-- Sección 3 -->
+[section-03_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#1-clase-rhythmplaygroundfn-displayable-song_file-offset_map00-offset_game0-threshold100-max_score1000-failsafefalse
+[section-03_1-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#11-m%C3%A9todo-load
+[section-03_1-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#12-m%C3%A9todo-beatmap_object
+[section-03_1-3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#13-m%C3%A9todo-accuracy_rate
+[section-03_1-4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#14-m%C3%A9todo-is_running
+[section-03_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#2-atributos-editables-de-la-clase
+[section-03_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#3-atributos-de-solo-lectura-de-la-clase
+
+
 <p align="center">
   <img width="90" height="90" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
@@ -29,7 +39,6 @@
   - [2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]
 
 </details>
-
 <details>
   <summary><h5>02: Rendimiento y requerimientos de tu juego.</h5></summary>
 <br>
@@ -39,3 +48,15 @@
 * **[3. Consideraciones de rendimiento de Ren'Py RhythmBeats.][section-02_3]**
 
 </details>
+<details>
+  <summary><h5>03: Documentación para programadores.</h5></summary>
+<br>
+
+* **[1. Clase RhythmPlayground()][section-03_1]**
+  - [1.1. Método load()][section-03_1-1]
+  - [1.2. Método beatmap_object()][section-03_1-2]
+  - [1.3. Método accuracy_rate()][section-03_1-3]
+  - [1.4. Método is_running()][section-03_1-4]
+
+* **[2. Atributos editables de la clase.][section-03_2]**
+* **[3. Atributos de solo lectura de la clase.][section-03_3]**
