@@ -20,6 +20,9 @@
 [section-03_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#2-atributos-editables-de-la-clase
 [section-03_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3#3-atributos-de-solo-lectura-de-la-clase
 
+<!-- Sección 4 -->
+[section-04_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#1-cargando-el-m%C3%B3dulo-en-el-juego
+
 
 <p align="center">
   <img width="90" height="90" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
@@ -39,8 +42,6 @@
   - [2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]
 
 </details>
-
----
 <details>
   <summary><h5>02: Rendimiento y requerimientos de tu juego.</h5></summary>
 <br>
@@ -50,8 +51,6 @@
 * **[3. Consideraciones de rendimiento de Ren'Py RhythmBeats.][section-02_3]**
 
 </details>
-
----
 <details>
   <summary><h5>03: Documentación para programadores.</h5></summary>
 <br>
@@ -65,3 +64,9 @@
 * **[3. Atributos de solo lectura de la clase.][section-03_3]**
 
 </details>
+<details>
+  <summary><h5>04: Tutorial de implementación.</h5></summary>
+<br>
+
+* **[1. Cargando el módulo en el juego.][section-04_1]**
+* **[1. Cargando el módulo en el juego.][section-04_1]**
