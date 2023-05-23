@@ -58,7 +58,7 @@
 
 <h2 align = "center"> Índice de la documentación: </h2>
 
-##### [01: Introducción a Ren'Py RhythmBeats!][section-05]
+## [01: Introducción a Ren'Py RhythmBeats!][section-05]
 > * **[1. ¿Qué es "Ren'Py RhythmBeats!"?][section-01_1]**
 > * **[2. ¿Cómo funciona el sistema de acción rítmica?][section-01_2]**
 >   - [2.1. El sistema de Beatmaps.][section-01_2-1]
