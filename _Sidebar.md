@@ -22,6 +22,14 @@
 
 <!-- Sección 4 -->
 [section-04_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#1-cargando-el-m%C3%B3dulo-en-el-juego
+[section-04_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#2-implementando-una-ui-simple-para-jugar
+[section-04_2-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#21-crear-la-screen-que-muestra-la-cascada-de-notas
+[section-04_2-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#22-crear-la-screen-para-mostrar-el-combo-y-otros-datos
+[section-04_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#3-creando-la-secuencia-de-juego
+[section-04_3-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#31-instanciando-la-clase-rhythmplayground
+[section-04_3-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#32-mostrando-las-screens-para-empezar-a-jugar
+[section-04_3-3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#33-decidiendo-el-flujo-de-la-partida
+[section-04_4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4#4-c%C3%B3digo-completo-de-este-tutorial
 
 
 <p align="center">
@@ -69,4 +77,11 @@
 <br>
 
 * **[1. Cargando el módulo en el juego.][section-04_1]**
-* **[1. Cargando el módulo en el juego.][section-04_1]**
+* **[2. Implementando una UI simple para jugar.][section-04_2]**
+  - [2.1. Crear la Screen que muestra la cascada de notas.][section-04_2-1]
+  - [2.2. Crear la Screen para mostrar el Combo y otros datos.][section-04_2-2]
+* **[3. Creando la secuencia de juego.][section-04_3]**
+  - [3.1. Instanciando la clase RhythmPlayground().][section-04_3-1]
+  - [3.2. Mostrando las screens para empezar a jugar.][section-04_3-2]
+  - [3.3. Decidiendo el flujo de la partida.][section-04_3-3]
+* **[4. Código completo de este tutorial.][section-04_4]**
