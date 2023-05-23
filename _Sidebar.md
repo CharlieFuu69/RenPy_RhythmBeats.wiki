@@ -17,10 +17,10 @@
 
 * **[1. ¿Qué es "Ren'Py RhythmBeats!"?][section-01_1]**
 * **[2. ¿Cómo funciona el sistema de acción rítmica?][section-01_2]**
-  - **[2.1. El sistema de Beatmaps.][section-01_2-1]**
-  - **[2.2. ¿Cómo se detectan los toques del jugador en Ren'Py RhythmBeats?][section-01_2-2]**
-  - **[2.3. El "Umbral de Reacción". ¿Qué es esto?][section-01_2-3]**
-  - **[2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]**
+  - [2.1. El sistema de Beatmaps.][section-01_2-1]
+  - [2.2. ¿Cómo se detectan los toques del jugador en Ren'Py RhythmBeats?][section-01_2-2]
+  - [2.3. El "Umbral de Reacción". ¿Qué es esto?][section-01_2-3]
+  - [2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]
 
 </details>
 
