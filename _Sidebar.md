@@ -41,7 +41,6 @@
 </details>
 
 ---
-
 <details>
   <summary><h5>02: Rendimiento y requerimientos de tu juego.</h5></summary>
 <br>
@@ -53,7 +52,6 @@
 </details>
 
 ---
-
 <details>
   <summary><h5>03: Documentación para programadores.</h5></summary>
 <br>
@@ -67,5 +65,3 @@
 * **[3. Atributos de solo lectura de la clase.][section-03_3]**
 
 </details>
-
----
