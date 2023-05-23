@@ -50,15 +50,13 @@
 [section-05_4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5#4-librer%C3%ADas-de-terceros-utilizadas-en-beatmapexe
 
 
-
-
 <p align="center">
   <img width="90" height="90" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
 
 <h2 align = "center"> Índice de la documentación: </h2>
 
-## [01: Introducción a Ren'Py RhythmBeats!][section-05]
+#### [01: Introducción a Ren'Py RhythmBeats!][section-01]
 > * **[1. ¿Qué es "Ren'Py RhythmBeats!"?][section-01_1]**
 > * **[2. ¿Cómo funciona el sistema de acción rítmica?][section-01_2]**
 >   - [2.1. El sistema de Beatmaps.][section-01_2-1]
@@ -66,51 +64,35 @@
 >   - [2.3. El "Umbral de Reacción". ¿Qué es esto?][section-01_2-3]
 >   - [2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]
 
-</details>
-<details>
-  <summary><h5>02: Rendimiento y requerimientos de tu juego.</h5></summary>
-<br>
+#### [02: Rendimiento y requerimientos de tu juego.][section-02]
+> * **[1. Compatibilidad de Ren'Py RhythmBeats.][section-02_1]**
+> * **[2. Requisitos mínimos de Ren'Py RhythmBeats.][section-02_2]**
+> * **[3. Consideraciones de rendimiento de Ren'Py RhythmBeats.][section-02_3]**
 
-* **[1. Compatibilidad de Ren'Py RhythmBeats.][section-02_1]**
-* **[2. Requisitos mínimos de Ren'Py RhythmBeats.][section-02_2]**
-* **[3. Consideraciones de rendimiento de Ren'Py RhythmBeats.][section-02_3]**
+#### [03: Documentación para programadores.][section-03]
+> * **[1. Clase RhythmPlayground()][section-03_1]**
+>   - [1.1. Método load()][section-03_1-1]
+>   - [1.2. Método beatmap_object()][section-03_1-2]
+>   - [1.3. Método accuracy_rate()][section-03_1-3]
+>   - [1.4. Método is_running()][section-03_1-4]
+> * **[2. Atributos editables de la clase.][section-03_2]**
+> * **[3. Atributos de solo lectura de la clase.][section-03_3]**
 
-</details>
-<details>
-  <summary><h5>03: Documentación para programadores.</h5></summary>
-<br>
+#### [04: Tutorial de implementación.][section-04]
+> * **[1. Cargando el módulo en el juego.][section-04_1]**
+> * **[2. Implementando una UI simple para jugar.][section-04_2]**
+>   - [2.1. Crear la Screen que muestra la cascada de notas.][section-04_2-1]
+>   - [2.2. Crear la Screen para mostrar el Combo y otros datos.][section-04_2-2]
+> * **[3. Creando la secuencia de juego.][section-04_3]**
+>   - [3.1. Instanciando la clase RhythmPlayground().][section-04_3-1]
+>   - [3.2. Mostrando las screens para empezar a jugar.][section-04_3-2]
+>   - [3.3. Decidiendo el flujo de la partida.][section-04_3-3]
+> * **[4. Código completo de este tutorial.][section-04_4]**
 
-* **[1. Clase RhythmPlayground()][section-03_1]**
-  - [1.1. Método load()][section-03_1-1]
-  - [1.2. Método beatmap_object()][section-03_1-2]
-  - [1.3. Método accuracy_rate()][section-03_1-3]
-  - [1.4. Método is_running()][section-03_1-4]
-* **[2. Atributos editables de la clase.][section-03_2]**
-* **[3. Atributos de solo lectura de la clase.][section-03_3]**
-
-</details>
-<details>
-  <summary><h5>04: Tutorial de implementación.</h5></summary>
-<br>
-
-* **[1. Cargando el módulo en el juego.][section-04_1]**
-* **[2. Implementando una UI simple para jugar.][section-04_2]**
-  - [2.1. Crear la Screen que muestra la cascada de notas.][section-04_2-1]
-  - [2.2. Crear la Screen para mostrar el Combo y otros datos.][section-04_2-2]
-* **[3. Creando la secuencia de juego.][section-04_3]**
-  - [3.1. Instanciando la clase RhythmPlayground().][section-04_3-1]
-  - [3.2. Mostrando las screens para empezar a jugar.][section-04_3-2]
-  - [3.3. Decidiendo el flujo de la partida.][section-04_3-3]
-* **[4. Código completo de este tutorial.][section-04_4]**
-
-</details>
-<details>
-  <summary><h5>05: Tutorial de implementación.</h5></summary>
-<br>
-
-* **[1. Creando la secuencia del Beatmap en un DAW de producción musical.][section-05_1]**
-* **[2. ¿Cómo usar la herramienta `beatmap.exe` para convertir archivos MIDI en Beatmaps (.beat)?][section-05_2]**
-  - [2.1. ¿Cómo convertir un archivo MIDI a Beatmap?][section-05_2-1]
-  - [2.2. ¿Cómo obtener las estadísticas de un archivo .beat o .midi sin convertirlo?][section-05_2-2]
-* **[3. Errores específicos al convertir un archivo.][section-05_3]**
-* **[4. Librerías de terceros utilizadas en "beatmap.exe".][section-05_4]**
+#### [05: ¿Cómo crear beatmaps?][section-05]
+> * **[1. Creando la secuencia del Beatmap en un DAW de producción musical.][section-05_1]**
+> * **[2. ¿Cómo usar la herramienta `beatmap.exe` para convertir archivos MIDI en Beatmaps (.beat)?][section-05_2]**
+>   - [2.1. ¿Cómo convertir un archivo MIDI a Beatmap?][section-05_2-1]
+>   - [2.2. ¿Cómo obtener las estadísticas de un archivo .beat o .midi sin convertirlo?][section-05_2-2]
+> * **[3. Errores específicos al convertir un archivo.][section-05_3]**
+> * **[4. Librerías de terceros utilizadas en "beatmap.exe".][section-05_4]**
