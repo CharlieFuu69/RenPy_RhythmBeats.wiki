@@ -18,7 +18,7 @@
 <h2 align = "center"> Índice de la documentación: </h2>
 
 <details>
-  <summary><h5>Sección 1: Introducción a Ren'Py RhythmBeats!</h5></summary>
+  <summary><h5>01: Introducción a Ren'Py RhythmBeats!</h5></summary>
 <br>
 
 * **[1. ¿Qué es "Ren'Py RhythmBeats!"?][section-01_1]**
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-  <summary><h5>Sección 2: Rendimiento y requerimientos de tu juego.</h5></summary>
+  <summary><h5>02: Rendimiento y requerimientos de tu juego.</h5></summary>
 <br>
 
 * **[1. Compatibilidad de Ren'Py RhythmBeats.][section-02_1]**
