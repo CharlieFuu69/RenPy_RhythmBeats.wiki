@@ -6,11 +6,7 @@
 
 En esta sección encontrarás todo lo necesario para comenzar a escribir código en tu juego, utilizando el sistema de acción rítmica dispuesto en el módulo de **Ren'Py RhythmBeats!**
 
----
-
-<h3 align="center">1. Clases y métodos del módulo <code>rhythmbeats.rpym</code></h3>
-
-Aquí está documentado el cómo está constituido **Ren'Py RhythmBeats!**. Como la lógica más "compleja" del  sistema rítmico es manejada por el módulo, no necesitas hacer demasiadas maniobras para implementarlo.
+Aquí encontrarás los elementos que puedes utilizar de **Ren'Py RhythmBeats!** en tu juego. Como la lógica más "compleja" del sistema rítmico es manejada por el módulo, no necesitas hacer demasiadas maniobras para implementarlo.
 
 > _**[¡NUEVO!]:** Ahora el sistema rítmico posee un apartado para obtener puntajes por tocar una nota. Pon atención a los cambios aplicados en esta sección._
 
@@ -18,7 +14,7 @@ En fin, vamos a ver las clases y métodos que posee el módulo `rhythmbeats.rpym
 
 ---
 
-#### 1.1. Clase `RhythmPlayground(fn, displayable, song_file, offset_map=0.0, offset_game=0, threshold=100, max_score=1000 failsafe=False)`.
+#### 1. Clase `RhythmPlayground(fn, displayable, song_file, offset_map=0.0, offset_game=0, threshold=100, max_score=1000 failsafe=False)`.
 
 Esta clase se encarga de gestionar la carga y procesamiento de los beatmaps, seguido de la interpretación de los toques del jugador, los cálculos de precisión al momento de tocar las notas en el juego, y la representación gráfica de la partida.
 
@@ -85,7 +81,7 @@ Estos parámetros son los siguientes:
 
 Ahora, los métodos que puedes ocupar de la clase `RhythmPlayground()` son los siguientes:
 
-#### 1.2. Método `load()`.
+#### 1.1. Método `load()`.
 
 Este método carga y procesa las secuencias de un archivo beatmap de una canción en específico. El archivo `.beat` debe ser señalado en el momento en que se crea una instancia de la clase.
 
@@ -95,7 +91,7 @@ Este método debe ser llamado posterior a instanciar la clase. No recibe ningún
 
 ---
 
-#### 1.3. Método `beatmap_object()`.
+#### 1.2. Método `beatmap_object()`.
 
 Este método retorna un objeto iterable `itertools.zip_longest` con el beatmap para la visualización de los taps en una screen. Esto ayuda a iterar el beatmap con solo 1 bucle for en donde quieras hacerlo. Es muy útil si no quieres usar el renderizador que posee por defecto  posees los conocimientos suficientes para crear tu propio renderizador de notas musicales con `SpriteManager()` u otros displayables `Sprite` de Ren'Py.
 
@@ -103,7 +99,7 @@ Este método debe ser llamado posterior a instanciar la clase. No recibe ningún
 
 ---
 
-#### 1.4. Método `accuracy_rate()`.
+#### 1.3. Método `accuracy_rate()`.
 
 Este método devuelve una tupla con la precisión media del jugador durante la partida, y la tendencia de reacción (en atraso o en adelanto) con flechas.
 
@@ -116,7 +112,7 @@ Puedes usar este método para obtener estadísticas durante la partida o al fina
 
 ---
 
-#### 1.5. Método `is_running()`.
+#### 1.4. Método `is_running()`.
 
 Este método retorna `True` si el mapa aún se está ejecutando. En el caso contrario, retorna `False` si se recorrieron todas las notas del Beatmap.
 
