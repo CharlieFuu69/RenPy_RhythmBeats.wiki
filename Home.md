@@ -16,6 +16,7 @@
 >    <img align="left" src="https://user-images.githubusercontent.com/77955772/143798585-2a612721-a193-4ec0-af5f-811c6bef6c4c.png"/>
 >    <h4>Ten en consideración:</h4>
 > </p>
+>
 > La documentación puede estar sujeta a cambios con el paso del tiempo, a medida que se van emitiendo actualizaciones del módulo.
 > En síntesis, la documentación considera que posees la última versión emitida del módulo.
 
@@ -23,6 +24,7 @@
 >    <img align="left" src="https://user-images.githubusercontent.com/77955772/143798585-2a612721-a193-4ec0-af5f-811c6bef6c4c.png"/>
 >    <h4>Migración de la documentación:</h4>
 > </p>
+>
 > La documentación se está migrando hacia la sección "Wiki" del repositorio. Es posible que no se muestren todas las imágenes aún, por lo que recomiendo visitar la sección antigua en **[este link!](https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/README.md)**
 
 En esta carpeta encontrarás toda la información que necesitas para implementar el sistema rítmico en tu juego hecho con Ren'Py.
@@ -44,6 +46,8 @@ A lo largo de la documentación se asume que posees conocimientos acerca del **<
 * **[SECCIÓN 4: Tutorial de Implementación.](doc_section_04.md)**
 
 * **[SECCIÓN 5: ¿Cómo crear beatmaps para Ren'Py RhythmBeats?](doc_section_05.md)**
+
+* **[SECCIÓN 6: "Ren'Py RhythmBeats! Game" - FAQ del usuario final]()**
 
 ---
 
