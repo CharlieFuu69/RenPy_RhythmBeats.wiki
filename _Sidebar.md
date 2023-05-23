@@ -39,6 +39,9 @@
   - [2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]
 
 </details>
+
+---
+
 <details>
   <summary><h5>02: Rendimiento y requerimientos de tu juego.</h5></summary>
 <br>
@@ -48,6 +51,9 @@
 * **[3. Consideraciones de rendimiento de Ren'Py RhythmBeats.][section-02_3]**
 
 </details>
+
+---
+
 <details>
   <summary><h5>03: Documentación para programadores.</h5></summary>
 <br>
@@ -61,3 +67,5 @@
 * **[3. Atributos de solo lectura de la clase.][section-03_3]**
 
 </details>
+
+---
