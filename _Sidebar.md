@@ -1,3 +1,6 @@
+<!-- FAQ -->
+[game-faq]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ
+
 <!-- Sección 1 -->
 [section-01]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1
 
@@ -57,7 +60,7 @@
 <h2 align = "center"> Índice de la Wiki: </h2>
 
 #### FAQ de "Ren'Py RhythmBeats! Game"
-> **[Preguntas frecuentes del juego y más]()**
+> **[Preguntas frecuentes del juego y más][game-faq]**
 
 ---
 
