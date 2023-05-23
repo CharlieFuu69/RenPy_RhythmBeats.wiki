@@ -57,6 +57,7 @@
   - [1.2. Método beatmap_object()][section-03_1-2]
   - [1.3. Método accuracy_rate()][section-03_1-3]
   - [1.4. Método is_running()][section-03_1-4]
-
 * **[2. Atributos editables de la clase.][section-03_2]**
 * **[3. Atributos de solo lectura de la clase.][section-03_3]**
+
+</details>
