@@ -56,7 +56,7 @@
 
 <h2 align = "center"> Índice de la Wiki: </h2>
 
-#### FAQ "Ren'Py RhythmBeats! Game"
+#### FAQ de "Ren'Py RhythmBeats! Game"
 > **[Preguntas frecuentes del juego y más]()**
 
 ---
