@@ -27,9 +27,9 @@
 >
 > La documentación se está migrando hacia la sección "Wiki" del repositorio. Es posible que no se muestren todas las imágenes aún, por lo que recomiendo visitar la sección antigua en **[este link!](https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/README.md)**
 
-En esta carpeta encontrarás toda la información que necesitas para implementar el sistema rítmico en tu juego hecho con Ren'Py.
+En esta wiki encontrarás toda la información que necesitas para implementar el sistema rítmico en tu juego hecho con Ren'Py.
 
-A lo largo de la documentación se asume que posees conocimientos acerca del **<u>lenguaje de programación Python y Ren'Py</u>** para la implementación de este sistema rítmico.
+A lo largo de la documentación se asume que posees conocimientos abundantes sobre **<u>Python y Ren'Py</u>** para la implementación de este sistema rítmico.
 
 ¡Sigue los links de abajo para acceder a las secciones de la documentación!
 
