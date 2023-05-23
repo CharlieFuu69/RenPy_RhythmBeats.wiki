@@ -118,7 +118,7 @@ Este método retorna `True` si el mapa aún se está ejecutando. En el caso cont
 
 ---
 
-<h3 align="center">2. Atributos de la clase que puedes editar.</h3>
+<h3 align="center">2. Atributos editables de la clase.</h3>
 
 Al instanciar la clase `RhythmPlayground()` puedes editar algunos atributos.
 
@@ -153,7 +153,7 @@ Al igual que con el archivo de Beatmap, se puede acceder a este archivo de audio
 
 ---
 
-<h3 align="center">3. Atributos de la clase a los que puedes acceder.</h3>
+<h3 align="center">3. Atributos de solo lectura de la clase.</h3>
 
 Al instanciar la clase `RhythmPlayground()`, también puedes tener acceso a los valores de algunos atributos que pueden ser útiles para mostrar en el HUD de la partida o para depurar la actividad de juego, ya que se actualizan siempre.
 
