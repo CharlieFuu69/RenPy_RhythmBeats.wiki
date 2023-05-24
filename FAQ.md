@@ -18,4 +18,4 @@
 >    <h4>Sección en construcción:</h4>
 > </p>
 >
-> La Wiki del repositorio aún está en etapa de reconstrucción, por lo que este contenido no estará disponible hasta nuevo aviso.
+> La sección de FAQ aún está en construcción. Encuentra información relacionada al juego en **[este link!](https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/DETALLES_DEMO.md)**.
