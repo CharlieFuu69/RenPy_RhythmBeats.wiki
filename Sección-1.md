@@ -1,3 +1,8 @@
+<!-- Hipervínculos -->
+[rbs-wiki]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki
+[doc-section-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2
+[doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5
+
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
@@ -10,12 +15,12 @@ En esta sección verás una introducción acerca del módulo e información de c
 
 <h3 align="center"> 1. ¿Qué es "Ren'Py RhythmBeats!"? </h3>
 
-<p align="center"><img width="90%" height="90%" src="img/doc_image_01.png"/></p>
+<p align="center"><img width="90%" height="90%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_01.png"/></p>
 <h6 align = "center"> <i>Screenshot: Juego demostrativo de Ren'Py RhythmBeats! con el 2DMV de "BANZAI! digital trippers".</i> </h6>
 
 **Ren'Py RhythmBeats!** es un módulo que te proporciona las funcionalidades básicas para que puedas implementar un minijuego de ritmo en un proyecto de Ren'Py.
 
-Actualmente este sistema de acción rítmica sirve para juegos destinados a <ins>**plataformas de PC**</ins>, pero se está trabajando en la compatibilidad con dispositivos móviles (pantallas táctiles). Puedes obtener más información acerca de la compatibilidad en la **[Sección 2](doc_section_02.md)** de esta documentación.
+Actualmente este sistema de acción rítmica sirve para juegos destinados a <ins>**plataformas de PC**</ins>, pero se está trabajando en la compatibilidad con dispositivos móviles (pantallas táctiles). Puedes obtener más información acerca de la compatibilidad en la **[Sección 2][doc-section-02]** de esta documentación.
 
 Para crear minijuegos, este sistema rítmico proporciona 2 carriles o pistas de notas para la cascada visual en el juego, lo que ayuda a que los jugadores puedan completar las canciones sin muchas complicaciones. No es un sistema rítmico complejo, pero pienso que es suficiente como para una novela visual.
 
@@ -33,7 +38,7 @@ Los conceptos presentes en este ítem son completamente inherentes al sistema r�
 
 El algoritmo de este módulo y el de casi todos los juegos rítmicos que existen, funcionan respecto de un **"beatmap"**. Los beatmaps (mapas de pulsos) están constituidas de muchas marcas de tiempo (o timestamps) donde cada una de estas marcas de tiempo son equivalentes a una nota que va cayendo por la pantalla.
 
-<p align="center"><img src="img/doc_image_02.png"/></p>
+<p align="center"><img src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_02.png"/></p>
 <h6 align = "center"> <i>Screenshot: Formato de uno de los beatmaps del juego demostrativo.</i> </h6>
 
 Si miraste bien ese screenshot, probablemente ya te diste cuenta de como funciona el beatmap. En lo que respecta a **Ren'Py RhythmBeats!**, este sistema utiliza un formato de beatmap basado en **CSV (Valores separados por comas)** como el que se aprecia en el screenshot.
@@ -42,9 +47,7 @@ Las dos columnas que se ven ahí, corresponden a los dos carriles de notas que a
 
 Puedes generar los mapas con algún software musical en formato MIDI y luego procesarlos con la **herramienta de conversión de Ren'Py RhythmBeats!**.
 
-> _**Nota:** Por el momento, "Ren'Py RhythmBeats!" posee su propio formato de archivo Beatmap, pero hay una pequeña posibilidad que en el futuro agregue soporte para charters como "Moonscraper Chart Editor"._
-
-En la **[Sección 5](doc_section_05.md)** encontrarás un tutorial y las descargas necesarias para crear secuencias MIDI con FL Studio Mobile, y las instrucciones para convertir el archivo MIDI en un archivo `.beat` mediante la herramienta de conversión.
+En la **[Sección 5][doc-section-05]** encontrarás un tutorial y las descargas necesarias para crear secuencias MIDI con FL Studio Mobile, y las instrucciones para convertir el archivo MIDI en un archivo `.beat` mediante la herramienta de conversión.
 
 ---
 
@@ -62,7 +65,7 @@ El "umbral de reacción" es <u>el rango de tiempo que el jugador dispone para to
 
 Una forma gráfica de representar el "umbral de detección", es la siguiente:
 
-<p align="center"><img width="90%" height="90%" src="img/doc_image_03.png"/></p>
+<p align="center"><img width="90%" height="90%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_03.png"/></p>
 <h6 align = "center"> <i>Gráfico: Umbral de reacción en la cascada de notas.</i> </h6>
 
 Por defecto, el sistema rítmico que pone a disposición el módulo de **Ren'Py RhythmBeats!** tiene fijado un umbral de detección de **100 milisegundos** tanto para toques adelantados o atrasados, lo que permite darle al jugador un total de **200 milisegundos** para acertar una nota. Este tiempo es más que suficiente para que el jugador toque correctamente una nota.
@@ -79,9 +82,10 @@ El **Offset** es una compensación de tiempo que se le aplica al beatmap para qu
 
 El módulo permite configurar dos tipos de Offset, pero eso será explicado en el apartado de documentación de código.
 
-
-
 ---
 
-<h4 align = "center"> ¡Navega por la documentación! </h6>
-<h5 align = "center"> <a href="README.md"> Ir al Inicio </a> | <a href="doc_section_02.md"> Ir a la Sección 2</a> </h6>
+<h4 align = "center"> ¡Navega por la documentación! </h4>
+<h5 align = "center">
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki"> Ir al Inicio </a> |
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2"> Ir a la Sección 2</a>
+</h5>
