@@ -372,4 +372,8 @@ label stage_failed:
 ---
 
 <h4 align = "center"> ¡Navega por la documentación! </h4>
-<h5 align = "center"> <a href="doc_section_03.md"> Ir a la Sección 3 </a> | <a href="doc_section_05.md"> Ir a la Sección 5</a> </h5>
+<h4 align = "center"> ¡Navega por la documentación! </h4>
+<h5 align = "center">
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3"> Ir a la Sección 3 </a> |
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5"> Ir a la Sección 5 </a>
+</h5>
