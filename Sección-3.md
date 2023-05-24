@@ -216,4 +216,8 @@ Y eso es todo lo que conforma al módulo `rhythmbeats.rpym`. Ahora solo te falta
 ---
 
 <h4 align = "center"> ¡Navega por la documentación! </h4>
-<h5 align = "center"> <a href="doc_section_02.md"> Ir a la Sección 2 </a> | <a href="doc_section_04.md"> Ir a la Sección 4</a> </h5>
+<h4 align = "center"> ¡Navega por la documentación! </h4>
+<h5 align = "center">
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2"> Ir a la Sección 2 </a> |
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-4"> Ir a la Sección 4</a>
+</h5>
