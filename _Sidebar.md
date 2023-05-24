@@ -4,12 +4,12 @@
 <!-- Sección 1 -->
 [section-01]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1
 
-[section-01_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1:-Introducci%C3%B3n-a-Ren'Py-RhythmBeats!#-1-qu%C3%A9-es-renpy-rhythmbeats-
-[section-01_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1:-Introducci%C3%B3n-a-Ren'Py-RhythmBeats!#-2-c%C3%B3mo-funciona-el-sistema-de-acci%C3%B3n-r%C3%ADtmica-
-[section-01_2-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1:-Introducci%C3%B3n-a-Ren'Py-RhythmBeats!#21-el-sistema-de-beatmaps
-[section-01_2-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1:-Introducci%C3%B3n-a-Ren'Py-RhythmBeats!#22-c%C3%B3mo-se-detectan-los-toques-del-jugador-en-renpy-rhythmbeats
-[section-01_2-3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1:-Introducci%C3%B3n-a-Ren'Py-RhythmBeats!#23-el-umbral-de-reacci%C3%B3n-qu%C3%A9-es-esto
-[section-01_2-4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1:-Introducci%C3%B3n-a-Ren'Py-RhythmBeats!#24-qu%C3%A9-es-el-offset-de-un-beatmap
+[section-01_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1#-1-qu%C3%A9-es-renpy-rhythmbeats-
+[section-01_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1#-2-c%C3%B3mo-funciona-el-sistema-de-acci%C3%B3n-r%C3%ADtmica-
+[section-01_2-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1#21-el-sistema-de-beatmaps
+[section-01_2-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1#22-c%C3%B3mo-se-detectan-los-toques-del-jugador-en-renpy-rhythmbeats
+[section-01_2-3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1#23-el-umbral-de-reacci%C3%B3n-qu%C3%A9-es-esto
+[section-01_2-4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1#24-qu%C3%A9-es-el-offset-de-un-beatmap
 
 <!-- Sección 2 -->
 [section-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2
