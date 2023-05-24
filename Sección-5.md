@@ -1,16 +1,22 @@
+<!-- Hipervínculos -->
+[repo-home]: https://github.com/CharlieFuu69/RenPy_RhythmBeats
+[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module
+[rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
+[discussions]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/discussions/categories/general
+
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
-<h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h1>
-<h1 align = "center"> Sección 5: ¿Cómo crear beatmaps?</h5>
+<h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h6>
+<h1 align = "center"> Sección 5: ¿Cómo crear beatmaps?</h1>
 
 ---
 
 <p align="center">
   <img align="left" width="30" height="30" src="https://user-images.githubusercontent.com/77955772/195962734-6a3e86be-c5c5-475f-8980-815819b07dfa.png"/>
-  <h4>
-    ¡Descargas disponibles! Obtén el  <i>Kit de desarrollo de Ren'Py RhythmBeats!</i> desde <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module">este lanzamiento</a>
-  </h4>
+  
+  **¡Descargas disponibles! Obtén el <i>Kit de desarrollo de Ren'Py RhythmBeats!</i> desde [este lanzamiento][rbs-module]**
+
 </p>
 
 ---
@@ -80,7 +86,7 @@ Aquí abajo he creado un tutorial que te puede ayudar a usarlo.
 
 * **Paso 1:**
   
-  Descarga el Kit de desarrollo de Ren'Py RhythmBeats! desde el **[Pre-Lanzamiento v1.02.1b](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module)**.
+  Descarga el Kit de desarrollo de Ren'Py RhythmBeats! desde el **[Pre-Lanzamiento v1.02.1b][rbs-module]**.
 
 * **Paso 2:**
   
@@ -166,12 +172,12 @@ Por lo general, los errores en la herramienta son notificados de forma clara. Si
 
 Hasta aquí llega la documentación de **Ren'Py RhythmBeats!**
 
-Si tienes dudas acerca de cómo utilizar el módulo, o encontraste un error fatal en el funcionamiento, puedes abrir un post en la categoría **"General"** de la sección **"Discussions"** :3
+Si tienes dudas acerca de cómo utilizar el módulo, o encontraste un error fatal en el funcionamiento, puedes abrir un post en la sección **[Discussions > General][discussions]** :3
 
 ---
 
 <h5 align = "center"> ¡Ya has recorrido toda la documentación! ¿Qué quieres hacer ahora? </h5>
 
-* **Ir al [Inicio del repositorio.](https://github.com/CharlieFuu69/RenPy_RhythmBeats)**
-* **Descargar el [Juego demostrativo de Ren'Py RhythmBeats! (Beta).](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest)**
-* **Descargar el [Kit de desarrollo de Ren'Py RhythmBeats!](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module)**
+* **Ir al [Inicio del repositorio][repo-home].**
+* **Descargar el [Juego demostrativo "Ren'Py RhythmBeats! Game"][rbs-latest].**
+* **Descargar el [Kit de desarrollo de Ren'Py RhythmBeats!][rbs-module]**
