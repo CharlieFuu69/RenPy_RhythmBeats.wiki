@@ -60,14 +60,14 @@ La escala de dificultad se determina en función de la cantidad de notas necesar
 
 Aquí abajo se listan las pistas musicales que hasta el momento tienen beatmap creado. La mayoría de las pistas poseen una capa de video de 2DMVs/3DMVs oficiales de sus franquicias o creadores.
 
+Haz click sobre una sección para desplegar su respectiva tabla de canciones.
+
 > <p align="left">
 >    <img align="left" src="https://user-images.githubusercontent.com/77955772/143798585-2a612721-a193-4ec0-af5f-811c6bef6c4c.png"/>
 >    <h4>Nota:</h4>
 > </p>
 >
 > Las pistas están ordenadas desde la adición más reciente a la más antigua.
-
-Haz click sobre una sección para desplegar su respectiva tabla de canciones.
 
 <details>
   <summary><h5>Project SEKAI: COLORFUL STAGE / Vocaloid:</h5></summary>
