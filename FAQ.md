@@ -164,11 +164,23 @@ Este error ocurre comunmente cuando el equipo (PC) no dispone de una conexión a
 
 ---
 
-#### 3.2 Error "`HTTPSConnectionPool(host="host", port=433): Read time out.`":
+#### 3.2. Error "`HTTPSConnectionPool(host="host", port=433): Read time out.`":
 
 Este error puede ocurrir generalmente durante una descarga de recursos, y es ocasionado porque la conexión entre el dispositivo y los servidores de GitHub se ha interrumpido, ya sea porque has desconectado al equipo de alguna conexión a Internet, o bien, porque tu red parece rechazar la recepción de paquetes desde este host.
 
 > **Solución:** No interrumpas la descarga apagando el acceso a WiFi/Datos móviles. Asegúrate de realizar la descarga de recursos mediante una red que proporcione una conexión estable a Internet.
+
+---
+
+#### 3.3. Error de ejecución por falsos positivos de antivirus:
+
+Hace un tiempo se me notificó de un error que no se producía en el juego mismo, sino que un antivirus detectó mi juego como una amenaza XD. Esta amenaza era identificada como `IDP.Generic` por AVG Antivirus.
+
+En realidad nunca entenderé por qué salta esa amenaza, si el juego lo he creado con contenido oficial (motor y programas de compilación como Inno Setup Compiler).
+
+> **Solución:** Esta amenaza es un falso positivo. Intenta actualizar las definiciones de virus de tu antivirus y ejecuta un examen nuevamente para comprobar si el falso positivo ha desaparecido.
+>
+> Este mismo falso positivo ha sido comentado en hilos de Reddit, por ejemplo, en **[r/antivirus](https://www.reddit.com/r/antivirus/comments/o0qnzv/idpgeneric_false_positive_from_avg_making_game/)**, y también en **[posts del foro comunitario de AVG](https://support.avg.com/answers?id=9060N000000EXurQAG)**.
 
 ---
 
