@@ -1,18 +1,25 @@
+<!-- Hipervínculos -->
+[doc-section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3
+[doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5
+[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module
+[rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
+
+
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
 <h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h6>
 <h1 align = "center"> Sección 4: Tutorial de implementación </h1>
 
-En esta sección encontrarás toda la información que necesitas para implementar el sistema de acción rítmica en tu juego, basándonos en la información proporcionada en la **[Sección 3](doc_section_03.md)** de esta documentación.
+En esta sección encontrarás toda la información que necesitas para implementar el sistema de acción rítmica en tu juego, basándonos en la información proporcionada en la **[Sección 3][doc-section-03]** de esta documentación.
 
 Se garantiza que el código presente en este tutorial (y el código del módulo) **funcionan en Ren'Py v7.3.x o posterior**. No se garantiza que funcione correctamente en versiones más antiguas ya que no ha sido probado.
 
 > _**Nota:** Se recomienda que primero <ins>**hagas un proyecto vacío de Ren'Py antes de implementar definitivamente.**</ins>_
 
-Antes de que continúes, asegúrate de descargar el **[Módulo de Ren'Py RhythmBeats!](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module)** en tu PC, pues de otro modo será imposible implementar esto XD.
+Antes de que continúes, asegúrate de descargar el **[Módulo de Ren'Py RhythmBeats!][rbs-module]** en tu PC, pues de otro modo será imposible implementar esto XD.
 
-Recuerda que los beatmaps **<u>se crean manualmente</u>**. Los tutoriales y recursos para empezar a crear beatmaps están en **[este link](doc_section_05.md)**!
+Recuerda que los beatmaps **<u>se crean manualmente</u>**. Los tutoriales y recursos para empezar a crear beatmaps están en **[este link][doc-section-05]**!
 
 Sin más que decir, ¡vamos a ver cómo debes implementar el sistema rítmico en tu juego!
 
@@ -39,14 +46,14 @@ init python:
 
 Ahora, viene la parte donde crearás una UI simple para jugar alguna canción.
 
-En primer lugar, debes tener una imagen para representar las notas en la pantalla, como por ejemplo, la imagen que se usa en el **[juego demostrativo de Ren'Py RhythmBeats!](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest)**:
+En primer lugar, debes tener una imagen para representar las notas en la pantalla, como por ejemplo, la imagen que se usa en el **[juego demostrativo de Ren'Py RhythmBeats!][rbs-latest]**:
 
-<p align="center"><img src="img/doc_image_05.png"/></p>
+<p align="center"><img src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_05.png"/></p>
 <h6 align = "center"> <i>Imagen: Nota musical utilizada en el juego demostrativo (128x128).</i> </h6>
 
 Por otro lado, el renderizador de notas musicales que posee el sistema de acción rítmica, utiliza el mismo modelo mostrado en el juego demostrativo **"Ren'Py RhythmBeats! Game"**, por lo que la siguiente imagen puedes usarla como base para guiar la caída de las notas:
 
-<p align="center"><img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/src/rhythmbeats-game/game/coregame/ui/ui_coregame_note_lane.png"/></p>
+<p align="center"><img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/src/rhythmbeats-game/game/coregame/ui/overlay/ui_overlay_note_lane.png"/></p>
 <h6 align = "center"> <i>Imagen: Guía de cascada utilizada en el juego demostrativo de Ren'Py RhythmBeats (1280x720).".</i> </h6>
 
 Para hacer las cosas más fáciles, puedes definir estas dos imágenes en Ren'Py de esta forma:
@@ -63,7 +70,7 @@ init:
 
 #### 2.1. Crear la Screen que muestra la cascada de notas.
 
-El sistema rítmico tiene la capacidad de renderizar (por defecto) la cascada de notas al estilo de **[Ren'Py RhythmBeats! Game](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest)**.
+El sistema rítmico tiene la capacidad de renderizar (por defecto) la cascada de notas al estilo de **[Ren'Py RhythmBeats! Game][rbs-latest]**.
 
 Para mostrar la cascada de notas necesitamos de una screen especialmente para esta actividad, ya que así se perturbará en menor medida el rendimiento visual.
 
