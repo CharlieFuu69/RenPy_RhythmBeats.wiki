@@ -1,6 +1,7 @@
 <!-- Shields -->
 [release]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases
 [release-badge]: https://img.shields.io/github/v/release/CharlieFuu69/RenPy_RhythmBeats?style=for-the-badge&logo=github
+[issues]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/issues
 
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
@@ -168,3 +169,7 @@ Este error ocurre comunmente cuando el equipo (PC) no dispone de una conexión a
 Este error puede ocurrir generalmente durante una descarga de recursos, y es ocasionado porque la conexión entre el dispositivo y los servidores de GitHub se ha interrumpido, ya sea porque has desconectado al equipo de alguna conexión a Internet, o bien, porque tu red parece rechazar la recepción de paquetes desde este host.
 
 > **Solución:** No interrumpas la descarga apagando el acceso a WiFi/Datos móviles. Asegúrate de realizar la descarga de recursos mediante una red que proporcione una conexión estable a Internet.
+
+---
+
+Si ocurren errores en el juego, no lo dudes y notifícalo en cualquiera de las redes sociales disponibles de **Ren'Py RhythmBeats!**, o crea un nuevo **[Issue][issues]** en el repositorio. Esto ayudará a determinar si algunos errores son bugs del juego, o son errores rutinarios. Si es lo último, ese error se agregará en este FAQ con su respectiva descripción.
