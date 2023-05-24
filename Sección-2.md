@@ -43,7 +43,7 @@ Las estadísticas de rendimiento que he obtenido en mi máquina (especificacione
 
 Aquí abajo adjunto un gráfico de líneas que indica la curva de FPS en función de la densidad de notas en un beatmap:
 
-<p align="center"><img width="90%" height = "90%" src="img/doc_image_04.png"/></p>
+<p align="center"><img width="90%" height = "90%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_04.png"/></p>
 <h6 align = "center"> <i>Gráfico: Curva de FPS con determinadas cantidades de notas de un beatmap.</i> </h6>
 
 Como ya te has dado cuenta, <ins>**los FPS tienden a caer cuando se cargan beatmaps con muchas notas musicales**</ins>. Esto no es por culpa del sistema de reconocimiento de taps como tal, sino que del algoritmo utilizado para el apartado gráfico en Ren'Py.
