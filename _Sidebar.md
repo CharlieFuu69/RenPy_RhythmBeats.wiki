@@ -66,7 +66,7 @@
 
 #### Documentación de Ren'Py RhythmBeats!
 
-#### [01: Introducción a Ren'Py RhythmBeats!][section-01]
+#### [Sección 1: Introducción a Ren'Py RhythmBeats!][section-01]
 > * **[1. ¿Qué es "Ren'Py RhythmBeats!"?][section-01_1]**
 > * **[2. ¿Cómo funciona el sistema de acción rítmica?][section-01_2]**
 >   - [2.1. El sistema de Beatmaps.][section-01_2-1]
@@ -74,12 +74,12 @@
 >   - [2.3. El "Umbral de Reacción". ¿Qué es esto?][section-01_2-3]
 >   - [2.4. ¿Qué es el "Offset" de un Beatmap?][section-01_2-4]
 
-#### [02: Rendimiento y requerimientos de tu juego.][section-02]
+#### [Sección 2: Rendimiento y requerimientos de tu juego.][section-02]
 > * **[1. Compatibilidad de Ren'Py RhythmBeats.][section-02_1]**
 > * **[2. Requisitos mínimos de Ren'Py RhythmBeats.][section-02_2]**
 > * **[3. Consideraciones de rendimiento de Ren'Py RhythmBeats.][section-02_3]**
 
-#### [03: Documentación para programadores.][section-03]
+#### [Sección 3: Documentación para programadores.][section-03]
 > * **[1. Clase `RhythmPlayground()`][section-03_1]**
 >   - [1.1. Método `load()`][section-03_1-1]
 >   - [1.2. Método `beatmap_object()`][section-03_1-2]
@@ -88,7 +88,7 @@
 > * **[2. Atributos editables de la clase.][section-03_2]**
 > * **[3. Atributos de solo lectura de la clase.][section-03_3]**
 
-#### [04: Tutorial de implementación.][section-04]
+#### [Sección 4: Tutorial de implementación.][section-04]
 > * **[1. Cargando el módulo en el juego.][section-04_1]**
 > * **[2. Implementando una UI simple para jugar.][section-04_2]**
 >   - [2.1. Crear la Screen que muestra la cascada de notas.][section-04_2-1]
@@ -99,7 +99,7 @@
 >   - [3.3. Decidiendo el flujo de la partida.][section-04_3-3]
 > * **[4. Código completo de este tutorial.][section-04_4]**
 
-#### [05: ¿Cómo crear beatmaps?][section-05]
+#### [Sección 5: ¿Cómo crear beatmaps?][section-05]
 > * **[1. Creando la secuencia del Beatmap en un DAW de producción musical.][section-05_1]**
 > * **[2. ¿Cómo usar la herramienta `beatmap.exe` para convertir archivos MIDI en Beatmaps (.beat)?][section-05_2]**
 >   - [2.1. ¿Cómo convertir un archivo MIDI a Beatmap?][section-05_2-1]
