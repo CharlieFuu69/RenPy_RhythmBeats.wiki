@@ -19,7 +19,7 @@ En este ítem se incluye información acerca de la jugabilidad y se muestran cie
 
 ---
 
-### 1.1 Interfaz de las partidas:
+#### 1.1 Interfaz de las partidas:
 
 <img align="center" src="https://user-images.githubusercontent.com/77955772/227761433-b2e86077-3b0d-4d23-b30e-1886c580fcc5.png"></img>
 <h4 align = "center"> <i>[Interfaz de juego - 2DMV: Highlight]</i> </h4>
@@ -38,7 +38,7 @@ En este ítem se incluye información acerca de la jugabilidad y se muestran cie
 
 ---
 
-### 1.2. Niveles de dificultad de las canciones:
+#### 1.2. Niveles de dificultad de las canciones:
 
 Las pistas del juego se clasifican en "niveles" de dificultad. Esto es visible desde el apartado de **"INFORMACIÓN DE LA PISTA"**, y a partir de la **[Actualización In-Game #05](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.00.1b_upd05)**, también es visible desde la lista de canciones.
 
@@ -55,7 +55,7 @@ La escala de dificultad se determina en función de la cantidad de notas necesar
 
 ---
 
-### 1.3. Canciones incluidas en el juego:
+#### 1.3. Canciones incluidas en el juego:
 
 Aquí abajo se listan las pistas musicales que hasta el momento tienen beatmap creado. La mayoría de las pistas poseen una capa de video de 2DMVs/3DMVs oficiales de sus franquicias o creadores.
 
@@ -151,11 +151,11 @@ A continuación se indican los requisitos mínimos para ejecutar el juego demost
 
 ---
 
-<h3 align="center" id="requirements"> 3. Ventanas de error rutinarias en el juego. </h3>
+<h3 align="center" id="requirements"> 3. Ventanas de error en el juego. </h3>
 
 En este ítem se listan los posibles errores que el juego podría mostrar durante su funcionamiento normal. Todos los errores que veas acá, son errores que pueden ocurrir debido a comportamientos ajenos a la ejecución normal del juego.
 
-### 3.1. Error "`Failed to establish a new connection: [Errno 11001] getaddrinfo failed.`":
+#### 3.1. Error "`Failed to establish a new connection: [Errno 11001] getaddrinfo failed.`":
 
 Este error ocurre comunmente cuando el equipo (PC) no dispone de una conexión a Internet.
 
@@ -163,7 +163,7 @@ Este error ocurre comunmente cuando el equipo (PC) no dispone de una conexión a
 
 ---
 
-### 3.2 Error "`HTTPSConnectionPool(host="host", port=433): Read time out.`":
+#### 3.2 Error "`HTTPSConnectionPool(host="host", port=433): Read time out.`":
 
 Este error puede ocurrir generalmente durante una descarga de recursos, y es ocasionado porque la conexión entre el dispositivo y los servidores de GitHub se ha interrumpido, ya sea porque has desconectado al equipo de alguna conexión a Internet, o bien, porque tu red parece rechazar la recepción de paquetes desde este host.
 
