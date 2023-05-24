@@ -13,7 +13,7 @@
 
 ---
 
-<h3 align="center" id="gameplay">1. Jugabilidad y detalles del juego </h3>
+<h3 align="center" id="gameplay">1. Jugabilidad y detalles del juego. </h3>
 
 En este ítem se incluye información acerca de la jugabilidad y se muestran ciertos elementos para familiarizarte con la interfaz del juego.
 
@@ -151,7 +151,7 @@ A continuación se indican los requisitos mínimos para ejecutar el juego demost
 
 ---
 
-<h3 align="center" id="requirements"> 3. Ventanas de error en el juego. </h3>
+<h3 align="center" id="requirements"> 3. Lista de errores rutinarios en el juego. </h3>
 
 En este ítem se listan los posibles errores que el juego podría mostrar durante su funcionamiento normal. Todos los errores que veas acá, son errores que pueden ocurrir debido a comportamientos ajenos a la ejecución normal del juego.
 
