@@ -14,7 +14,7 @@
 
 ---
 
-<h3 align="center" id="gameplay">1. ¿Cómo se juega "Ren'Py RhythmBeats! Game"?. </h3>
+<h3 align="center" id="gameplay">1. ¿Cómo se juega "Ren'Py RhythmBeats! Game"? </h3>
 
 En este ítem se incluye información acerca de la jugabilidad y se muestran ciertos elementos para familiarizarte con la interfaz y la mecánica juego.
 
