@@ -1,7 +1,7 @@
 <!-- Hipervínculos -->
 [rbs-wiki]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki
-[doc-section-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2
-[doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5
+[doc-section-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-2
+[doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5
 
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
