@@ -1,11 +1,11 @@
 <!-- FAQ -->
 [game-faq]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ
-[faq-01]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#1-jugabilidad-y-detalles-del-juego-
+[faq-01]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#1-c%C3%B3mo-se-juega-renpy-rhythmbeats-game-
 [faq-01_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#11-interfaz-de-las-partidas
 [faq-01_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#12-niveles-de-dificultad-de-las-canciones
 [faq-01_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#13-canciones-incluidas-en-el-juego
-[faq-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#-2-requerimientos-m%C3%ADnimos-para-ejecutar-el-juego-
-[faq-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#-3-lista-de-errores-rutinarios-en-el-juego-
+[faq-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#-2-cu%C3%A1les-son-los-requerimientos-m%C3%ADnimos-del-juego-
+[faq-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#-2-cu%C3%A1les-son-los-requerimientos-m%C3%ADnimos-del-juego-
 
 <!-- Sección 1 -->
 [section-01]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-1
@@ -67,12 +67,12 @@
 
 #### FAQ de "Ren'Py RhythmBeats! Game"
 **[Preguntas frecuentes del juego y más][game-faq]**
-> * **[1. Jugabilidad y detalles del juego.][faq-01]**
+> * **[1. ¿Cómo se juega "Ren'Py RhythmBeats! Game"?][faq-01]**
 >     - [1.1 Interfaz de las partidas.][faq-01_1]
 >     - [1.2. Niveles de dificultad de las canciones.][faq-01_2]
 >     - [1.3. Canciones incluidas en el juego.][faq-01_3]
-> * **[2. Requerimientos mínimos para ejecutar el juego.][faq-02]**
-> * **[3. Lista de errores rutinarios en el juego.][faq-03]**
+> * **[2. ¿Cuáles son los requerimientos mínimos del juego?][faq-02]**
+> * **[3. ¿Cuáles son los errores conocidos del juego?][faq-03]**
 
 ---
 
