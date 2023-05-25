@@ -29,7 +29,12 @@ Si eres jugador de **"Ren'Py RhythmBeats! Game"** y solo quieres acceder a las p
 
 ---
 
-<h4 align = "center"> ¿Empecemos? </h4>
+<h4 align = "center"> ¿Eres jugador de "Ren'Py RhythmBeats Game"? </h4>
 <h5 align = "center">
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1"> Ir a la Sección 1 ></a>
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1"> Ver las Preguntas Frecuentes (FAQ) </a>
+</h5>
+
+<h4 align = "center"> ¿Eres desarrollador/programador y usas Ren'Py? ¡Empecemos! </h4>
+<h5 align = "center">
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1"> Ver la documentación </a>
 </h5>
