@@ -32,5 +32,5 @@ En esta wiki encontrarás toda la información que necesitas para implementar el
 
 <h4 align = "center"> ¿Eres desarrollador/programador y usas Ren'Py? </h4>
 <h5 align = "center">
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1"> ¡Empecemos con la Sección 1 de la documentación! </a>
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-1"> ¡Empecemos con la Sección 1 de la documentación! </a>
 </h5>
