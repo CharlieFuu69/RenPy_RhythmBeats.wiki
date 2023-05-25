@@ -14,9 +14,9 @@
 
 ---
 
-<h3 align="center" id="gameplay">1. Jugabilidad y detalles del juego. </h3>
+<h3 align="center" id="gameplay">1. ¿Cómo se juega "Ren'Py RhythmBeats! Game"?. </h3>
 
-En este ítem se incluye información acerca de la jugabilidad y se muestran ciertos elementos para familiarizarte con la interfaz del juego.
+En este ítem se incluye información acerca de la jugabilidad y se muestran ciertos elementos para familiarizarte con la interfaz y la mecánica juego.
 
 ---
 
@@ -124,9 +124,9 @@ Haz click sobre una sección para desplegar su respectiva tabla de canciones.
 
 ---
 
-<h3 align="center" id="requirements"> 2. Requerimientos mínimos para ejecutar el juego. </h3>
+<h3 align="center" id="requirements"> 2. ¿Cuáles son los requerimientos mínimos del juego? </h3>
 
-A continuación se indican los requisitos mínimos para ejecutar el juego demostrativo. Por supuesto, estos requisitos están sujetos a cambios con el paso del tiempo.
+A continuación se indican los requisitos mínimos para ejecutar el juego demostrativo. Por supuesto, estos requisitos son un estimado y están sujetos a cambios con el paso del tiempo.
 
 ><p align="left">
 >    <img align="left" width="24" height="24" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/icons/windows.png"/>
@@ -144,7 +144,7 @@ A continuación se indican los requisitos mínimos para ejecutar el juego demost
 >    <h4>Requisitos mínimos para Linux:</h4>
 > </p>
 > 
-> * **Sistema operativo:** Varía según la distribución de Linux.
+> * **Sistema operativo:** Se ejecuta en la mayoría de distribuciones Linux. (Ejemplo: Ubuntu 16.04 o posterior)
 > * **Espacio disponible en el disco:** 2 GB o más.
 > * **Procesador:** 1.1 GHz de 4 núcleos o más.
 > * **RAM:** 2 GB o más.
@@ -152,9 +152,9 @@ A continuación se indican los requisitos mínimos para ejecutar el juego demost
 
 ---
 
-<h3 align="center" id="requirements"> 3. Lista de errores rutinarios en el juego. </h3>
+<h3 align="center" id="requirements"> 3. ¿Cuáles son los errores conocidos del juego? </h3>
 
-En este ítem se listan los posibles errores que el juego podría mostrar durante su funcionamiento normal. Todos los errores que veas acá, son errores que pueden ocurrir debido a comportamientos ajenos a la ejecución normal del juego.
+En este ítem se listan los posibles errores que el juego podría mostrar durante su funcionamiento normal. Todos los errores que veas acá, son errores que pueden ocurrir debido a comportamientos ajenos a la ejecución normal del juego, y por ende, son errores rutinarios.
 
 #### 3.1. Error "`Failed to establish a new connection: [Errno 11001] getaddrinfo failed.`":
 
