@@ -54,6 +54,6 @@ En dispositivos Android, el lag puede ser un poco mayor con beatmaps que tienen 
 
 <h4 align = "center"> ¡Navega por la documentación! </h4>
 <h5 align = "center">
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1"> Ir a la Sección 1 </a> |
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3"> Ir a la Sección 3</a>
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-1"> Ir a la Sección 1 </a> |
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3"> Ir a la Sección 3</a>
 </h5>
