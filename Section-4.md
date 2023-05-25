@@ -1,6 +1,6 @@
 <!-- Hipervínculos -->
-[doc-section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3
-[doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5
+[doc-section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3
+[doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5
 [rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module
 [rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
 
@@ -379,8 +379,7 @@ label stage_failed:
 ---
 
 <h4 align = "center"> ¡Navega por la documentación! </h4>
-<h4 align = "center"> ¡Navega por la documentación! </h4>
 <h5 align = "center">
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-3"> Ir a la Sección 3 </a> |
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-5"> Ir a la Sección 5 </a>
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3"> Ir a la Sección 3 </a> |
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5"> Ir a la Sección 5 </a>
 </h5>
