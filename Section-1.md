@@ -87,5 +87,5 @@ El módulo permite configurar dos tipos de Offset, pero eso será explicado en e
 <h4 align = "center"> ¡Navega por la documentación! </h4>
 <h5 align = "center">
     <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki"> Ir al Inicio </a> |
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-2"> Ir a la Sección 2</a>
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-2"> Ir a la Sección 2</a>
 </h5>
