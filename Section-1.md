@@ -11,6 +11,13 @@
 
 En esta sección verás una introducción acerca del módulo e información de cómo funcionará el sistema de acción rítmica una vez que lo hayas implementado en tu juego.
 
+> <p align="left">
+>    <img align="left" src="https://user-images.githubusercontent.com/77955772/143798585-2a612721-a193-4ec0-af5f-811c6bef6c4c.png"/>
+>    <h4>Antes de empezar:</h4>
+> </p>
+>
+> A lo largo de la documentación se asume que posees conocimientos abundantes sobre **<u>Python y Ren'Py</u>** para la implementación de este sistema rítmico.
+
 ---
 
 <h3 align="center"> 1. ¿Qué es "Ren'Py RhythmBeats!"? </h3>
