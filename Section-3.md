@@ -172,7 +172,7 @@ Este método retorna una cadena expresando el status de finalización de la part
 
 ---
 
-#### 1.5. Método `is_running()`.
+#### 1.6. Método `is_running()`.
 
 Este método retorna `True` si el mapa aún se está ejecutando. En el caso contrario, retorna `False` si se recorrieron todas las notas del Beatmap.
 
