@@ -1,9 +1,9 @@
 <!-- Hipervínculos -->
+
 [doc-section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3
 [doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5
 [rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module
 [rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
-
 
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
@@ -13,13 +13,13 @@
 
 En esta sección encontrarás toda la información que necesitas para implementar el sistema de acción rítmica en tu juego, basándonos en la información proporcionada en la **[Sección 3][doc-section-03]** de esta documentación.
 
-Se garantiza que el código presente en este tutorial (y el código del módulo) **funcionan en Ren'Py v7.3.x o posterior**. No se garantiza que funcione correctamente en versiones más antiguas ya que no ha sido probado.
+Se garantiza que el código presente en este tutorial (y el código del módulo) **funcionan en Ren'Py v7.3.x hasta v7.4.11**. No se garantiza que funcione correctamente en versiones más antiguas ya que no ha sido probado.
 
 > _**Nota:** Se recomienda que primero <ins>**hagas un proyecto vacío de Ren'Py antes de implementar definitivamente.**</ins>_
 
 Antes de que continúes, asegúrate de descargar el **[Módulo de Ren'Py RhythmBeats!][rbs-module]** en tu PC, pues de otro modo será imposible implementar esto XD.
 
-Recuerda que los beatmaps **<u>se crean manualmente</u>**. Los tutoriales y recursos para empezar a crear beatmaps están en **[este link][doc-section-05]**!
+Recuerda que los beatmaps **<u>se crean manualmente</u>**. Los tutoriales y recursos para empezar a crear beatmaps están en la **[Sección 5][doc-section-05]**.
 
 Sin más que decir, ¡vamos a ver cómo debes implementar el sistema rítmico en tu juego!
 
@@ -35,6 +35,7 @@ init python:
 ```
 
 Solo debes poner el nombre del archivo, sin la extensión `.rpymc`. En caso de que lo quieras colocar en alguna subcarpeta, la forma correcta sería:
+
 ```renpy
 init python:
     renpy.load_module("subcarpeta/rhythmbeats")
@@ -80,7 +81,7 @@ Suponiendo que tenemos instanciada la clase `RhythmPlayground()` en una variable
 screen note_waterfall():
     zorder 102
     modal True
-    
+
     add "my_note_lane"
 
     add rhythm.map_mgr ## Ejecución del mapa y cómputo de interacciones
@@ -118,20 +119,25 @@ screen stage_hud():
             ## Cuadro vertical de estadísticas
             vbox:
                 pos(0.1, 0.1)
-                text "Notas acertadas: %s" % my_instance.perfect
+                text "Notas acertadas: %s" % (my_instance.perfect + my_instance.great)
                 text "Notas fallidas: %s" % my_instance.miss
                 text "Combo: %s" % my_instance.combo
+
+            ## Esto muestra el juicio actual
+            add DynamicDisplayable(my_instance.judgement_display) align(0.5, 0.76)
 
         ## Alto ahí capo. Ya has fallado demasiadas notas XD
         else:
             python:
                 ui.close()
+                renpy.hide_screen("stage_hud")
                 renpy.jump("stage_failed")
 
     ## ¿Terminó la partida sin que fallaras? Nice =D
     else:
         python:
             ui.close()
+            renpy.hide_screen("stage_hud")
             renpy.jump("stage_cleared")
 
 
@@ -142,7 +148,7 @@ init python:
     config.per_frame_screens.append("stage_hud")
 ```
 
-Básicamente en esta screen puedes acceder a los atributos `perfect`, `miss` y `combo` de la clase `RhythmPlayground()` que se van actualizando a medida que la canción se ejecuta.
+Básicamente en esta screen puedes acceder a los atributos `perfect`, `great`, `miss` y `combo` de la clase `RhythmPlayground()` que se van actualizando a medida que la canción se ejecuta.
 
 Dos condicionales evalúan si la partida puede continuar o se detiene. Dentro de la condicional de `my_instance.is_running()` se comprueba si el jugador ha perdido menos de 15 notas. Si falla más de 15 notas, se va para el lobby xD.
 
@@ -170,19 +176,13 @@ label start:
 
     python:
         ## Instancia de la clase
-        my_instance = rbs.RhythmPlayground(
+        my_instance = RhythmPlayground(
                         fn = "my_beatmap.beat",
                         displayable = Transform("note_tap", zoom=0.55),
                         song_file = "audio/bgm_my_song_file.ogg",
                         offset_map = 0.5,
                         offset_game = 0)
 
-        ## Carga el beatmap
-        my_instance.load()
-
-        ## (Opcional) Un archivo de audio que se reproducirá cuando
-        ## el jugador pierda el combo (BRUH)
-        my_instance.miss_sound = "audio/sfx_note_miss.ogg"
 ```
 
 Hasta aquí tenemos todo bien.
@@ -264,7 +264,7 @@ Para probarlo en un proyecto vacío, reemplaza todo el contenido del archivo `sc
 ## Cargar el módulo
 init python:
     renpy.load_module("rhythmbeats")
-    
+
 
 ## ----------------------------------------------------------------- ##
 ## APARTADO DE DEFINICIONES DE IMÁGENES
@@ -273,7 +273,7 @@ init python:
 init:
     image note_tap = "gui/note_tap.png"
     image my_note_lane = "gui/my_note_lane.png"
-    
+
 
 ## ----------------------------------------------------------------- ##
 ## APARTADO DE SCREENS
@@ -302,20 +302,25 @@ screen stage_hud():
             ## Cuadro vertical de estadísticas
             vbox:
                 pos(0.1, 0.1)
-                text "Notas acertadas: %s" % my_instance.perfect
+                text "Notas acertadas: %s" % (my_instance.perfect + my_instance.great)
                 text "Notas fallidas: %s" % my_instance.miss
                 text "Combo: %s" % my_instance.combo
+
+            ## Esto muestra el juicio actual
+            add DynamicDisplayable(my_instance.judgement_display) align(0.5, 0.76)
 
         ## Alto ahí capo. Ya has fallado demasiadas notas XD
         else:
             python:
                 ui.close()
+                renpy.hide_screen("stage_hud")
                 renpy.jump("stage_failed")
 
     ## ¿Terminó la partida sin que fallaras? Nice =D
     else:
         python:
             ui.close()
+            renpy.hide_screen("stage_hud")
             renpy.jump("stage_cleared")
 
 
@@ -334,19 +339,12 @@ label start:
 
     python:
         ## Instancia de la clase
-        my_instance = rbs.RhythmPlayground(
+        my_instance = RhythmPlayground(
                         fn = "my_beatmap.beat",
                         displayable = Transform("note_tap", zoom=0.55),
                         song_file = "audio/bgm_my_song_file.ogg",
                         offset_map = 0.5,
                         offset_game = 0)
-
-        ## Carga el beatmap
-        my_instance.load()
-
-        ## (Opcional) Un archivo de audio que se reproducirá cuando
-        ## el jugador pierda el combo (BRUH)
-        my_instance.miss_sound = "audio/sfx_note_miss.ogg"
 
     ## Ejecución del juego
     show screen stage_hud ## Muestra el HUD de la partida
