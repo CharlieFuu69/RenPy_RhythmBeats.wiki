@@ -96,6 +96,9 @@ Haz click sobre una sección para desplegar su respectiva tabla de canciones.
 
 | Pistas musicales               | Artistas/Unidad                             | BPM | Dificultad | Full Combo | MV                                 |
 |---|---|---|---|---|---|
+| Mitaiken HORIZON               | Aqours                                      | 178 | L3         | 375 notas  | 3DMV: "Love Live! SIF ALL STARS"   |
+| Vitamin SUMMER!                | Liella!                                     | 170 | L3         | 326 notas  | No añadido                         |
+| Soldier game                   | Umi Sonoda, Maki Nishikino, Eli Ayase       | 132 | L3         | 324 notas  | No añadido                         |
 | GALAXY HidE and SeeK           | AZALEA                                      | 141 | L3         | 320 notas  | 3DMV: "Love Live! SIF ALL STARS"   |
 | START:DASH!!                   | μ's                                         | 150 | L4         | 393 notas  | 3DMV: "Love Live! SIF ALL STARS"   |
 | DIVE!                          | Setsuna Yuki (CV: Kusunoki Tomori)          | 180 | L4         | 411 notas  | No añadido                         |
