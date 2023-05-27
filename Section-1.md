@@ -1,4 +1,5 @@
 <!-- Hipervínculos -->
+
 [rbs-wiki]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki
 [doc-section-02]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-2
 [doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5
@@ -6,8 +7,8 @@
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
-<h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h1>
-<h1 align = "center"> Sección 1: Introducción a Ren'Py RhythmBeats! </h5>
+<h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h6>
+<h1 align = "center"> Sección 1: Introducción a Ren'Py RhythmBeats! </h1>
 
 En esta sección verás una introducción acerca del módulo e información de cómo funcionará el sistema de acción rítmica una vez que lo hayas implementado en tu juego.
 
@@ -25,9 +26,7 @@ En esta sección verás una introducción acerca del módulo e información de c
 <p align="center"><img width="90%" height="90%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_01.png"/></p>
 <h6 align = "center"> <i>Screenshot: Juego demostrativo de Ren'Py RhythmBeats! con el 2DMV de "BANZAI! digital trippers".</i> </h6>
 
-**Ren'Py RhythmBeats!** es un módulo que te proporciona las funcionalidades básicas para que puedas implementar un minijuego de ritmo en un proyecto de Ren'Py.
-
-Actualmente este sistema de acción rítmica sirve para juegos destinados a <ins>**plataformas de PC**</ins>, pero se está trabajando en la compatibilidad con dispositivos móviles (pantallas táctiles). Puedes obtener más información acerca de la compatibilidad en la **[Sección 2][doc-section-02]** de esta documentación.
+**Ren'Py RhythmBeats!** es un módulo que te proporciona las funcionalidades esenciales para implementar un minijuego de ritmo en un proyecto de Ren'Py en juegos destinados a PC.
 
 Para crear minijuegos, este sistema rítmico proporciona 2 carriles o pistas de notas para la cascada visual en el juego, lo que ayuda a que los jugadores puedan completar las canciones sin muchas complicaciones. No es un sistema rítmico complejo, pero pienso que es suficiente como para una novela visual.
 
@@ -48,7 +47,7 @@ El algoritmo de este módulo y el de casi todos los juegos rítmicos que existen
 <p align="center"><img src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_02.png"/></p>
 <h6 align = "center"> <i>Screenshot: Formato de uno de los beatmaps del juego demostrativo.</i> </h6>
 
-Si miraste bien ese screenshot, probablemente ya te diste cuenta de como funciona el beatmap. En lo que respecta a **Ren'Py RhythmBeats!**, este sistema utiliza un formato de beatmap basado en **CSV (Valores separados por comas)** como el que se aprecia en el screenshot.
+En lo que respecta a **Ren'Py RhythmBeats!**, este sistema utiliza un formato de beatmap basado en **CSV (Valores separados por comas)** como el que se aprecia en el screenshot.
 
 Las dos columnas que se ven ahí, corresponden a los dos carriles de notas que admite el sistema rítmico. Estos carriles han sido denominados en el archivo como `Keypad_L` y `Keypad_R`. Por supuesto, los números en su interior representan a cada una de las notas que se mostrarán en la pantalla del jugador.
 
