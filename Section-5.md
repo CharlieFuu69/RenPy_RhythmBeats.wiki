@@ -97,23 +97,23 @@ Aquí abajo he creado un tutorial que te puede ayudar a usarlo.
 * **Paso 3:**
   
   Busca el ejecutable `beatmap.exe` dentro de la carpeta `Beatmapping Tools` y haz doble click sobre el. Debería aparecerte una ventana de terminal similar a esta:
-  > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224456707-82ab2c4e-9f5f-4260-ace7-f31a3426c772.png">
+  > <img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/assets/77955772/92f6cf64-3883-4304-9617-f998a8371a74">
 
 * **Paso 4:**
 
   Para convertir una secuencia MIDI a BEATMAP, escribe el comando `convert`. Se desplegará una ventana del explorador para cargar el archivo MIDI en el programa. Selecciona el archivo haciendo doble click sobre el:
   
-  > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224457017-24446196-ccae-4cdf-8218-d2ed3ce2b1de.png">
+  > <img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/assets/77955772/26c68023-f68b-40da-a3b2-44a8cd430f75">
 
 * **Paso 5:**
   
   Si todo salió sin errores, verás una lectura de los pitchs detectados en ese archivo MIDI seguido de que se abrirá una nueva ventana del explorador, donde debes seleccionar el lugar en que debe guardarse el archivo convertido. Por supuesto, debes darle un nombre a ese archivo. La misma herramienta le dará la extensión `.beat` al guardar.
   
-  > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224457110-84f9f5b6-9288-44f8-9bc1-31ee7cac3af7.png">
+  > <img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/assets/77955772/8440a2b4-7782-4171-bc84-d6c68254f20b">
 
 Cuando el proceso haya finalizado verás una lectura con las estadísticas de la secuencia que hiciste, es decir, la **cantidad de notas en las pistas (L y R)**, y el **Full Combo** que corresponde a la suma de ambas cantidades. Una vez terminado el proceso, ya podrás ver el archivo `.beat` en el directorio donde lo guardaste.
 
-<img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224457212-66f5f2cd-5698-47f2-be60-f2451bf0417c.png">
+<img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/assets/77955772/e0cfb2e3-8a19-40ba-996c-c76052d2c5b9">
 
 Este archivo `.beat` es el que se usa para que el juego pueda mostrar la cascada de notas en pantalla. El contenido son solo números que representan el tiempo donde el jugador debe tocar las teclas.
 
@@ -127,14 +127,14 @@ La herramienta ofrece un comando de trabajo que abre estos archivos en modo de s
   
   Ejecuta el programa `beatmap.exe` y escribe el comando `read`. Se abrirá una ventana del explorador solicitando un archivo `.beat` o `.midi`. Cuando se abra esta ventana, selecciona el archivo que debe cargarse al programa:
   
-  > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224457563-2007bd09-74f6-405d-a50d-062520ebfde0.png">
+  > <img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/assets/77955772/51d31ef0-7bc8-48ab-8a5e-dcafc3a29065">
 
 * **Paso 2:**
   
   Si los archivos fueron procesados correctamente, debería visualizarse las estadísticas del Beatmap.
   Para ver una tabla con el índice y la secuencia completa del beatmap en pantalla, escribe `Y` y pulsa `ENTER`.
   
-  > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224457663-1d531612-eac6-4bc5-93a9-a170e4bc1105.png">
+  > <img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/assets/77955772/b5f3efa1-29e2-4ff8-95bf-cb177522eb3b">
 
 ---
 
