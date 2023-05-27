@@ -1,6 +1,6 @@
 <!-- Hipervínculos -->
 [repo-home]: https://github.com/CharlieFuu69/RenPy_RhythmBeats
-[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module
+[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.06.0b_module
 [rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
 [discussions]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/discussions/categories/general
 
@@ -90,12 +90,8 @@ Aquí abajo he creado un tutorial que te puede ayudar a usarlo.
 
 * **Paso 2:**
   
-  Después de descargar el archivo `RhythmBeats_Kit_v1.02.1b.zip`, extrae su contenido en una carpeta que te sea accesible.
-  
-  Dentro de la carpeta `RhythmBeats Kit v1.02.1b` encontrarás las herramientas para crear beatmaps, y el módulo de acción rítmica:
+  Después de descargar el archivo `RhythmBeats_Kit_v1.06.0b.zip`, extrae su contenido en una carpeta que te sea accesible.
 
-  > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224456505-510c52ea-183d-4f0d-9965-8afe7d4dc1d8.png">
-  >
   > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224456535-8fcf5c30-9c71-4af5-be68-0d6d6428c209.png">
 
 * **Paso 3:**
