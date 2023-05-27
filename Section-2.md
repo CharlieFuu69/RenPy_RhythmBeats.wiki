@@ -1,8 +1,8 @@
 <p align="center">
   <img width="180" height="180" src="https://user-images.githubusercontent.com/77955772/235035814-790e9d30-7aa3-41f5-b5ad-4b112cf89716.png">
 </p>
-<h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h1>
-<h1 align = "center"> Sección 2: Rendimiento y requerimientos de tu juego </h5>
+<h6 align = "center"> Documentación de "Ren'Py RhythmBeats!" </h6>
+<h1 align = "center"> Sección 2: Rendimiento y requerimientos de tu juego </h1>
 
 Con el uso de este sistema de acción rítmica, es posible que tu juego experimente algunos cambios en los requerimientos mínimos, ya que usualmente no se implementan sistemas como este en una novela visual.
 
@@ -10,17 +10,17 @@ Esta sección te entregará detalles estimados de lo que tu juego podría requer
 
 ---
 
-<h3 align="center">1. Compatibilidad de Ren'Py RhythmBeats.</h4>
+<h3 align="center">1. Compatibilidad de Ren'Py RhythmBeats.</h3>
 
-Actualmente el sistema rítmico de **Ren'Py RhythmBeats!** posee compatibilidad para teclados de PC y pantallas táctiles de dispositivos Android. Por el momento, el sistema posee una mejor capacidad de reacción en un teclado físico, ya que aún está en fase de desarrollo la habilidad de detección en pantallas táctiles.
+Actualmente el sistema rítmico de **Ren'Py RhythmBeats!** posee compatibilidad solo para plataformas de PC (Windows, Linux, etc). En cuanto al renderizador de notas nativo, este ha sido diseñado para juegos de 1280x720 píxeles.
 
-Las interacciones (por defecto) del sistema rítmico se ejecutan con las teclas `C` (pista izquierda) y `M` (pista derecha) en teclados físicos, mientras que para pantallas táctiles, el área izquierda y derecha acierta las notas de cada pista respectivamente.
+Las interacciones (por defecto) del sistema rítmico se ejecutan con las teclas `C` (pista izquierda) y `M` (pista derecha) en teclados físicos.
 
 ---
 
 <h3 align="center">2. Requisitos mínimos de Ren'Py RhythmBeats.</h3>
 
-Este sistema de acción rítmica, y el **[Juego demostrativo de Ren'Py RhythmBeats](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest)**, han sido desarrollado en una máquina con las siguientes especificaciones técnicas:
+Este sistema de acción rítmica, y el **[Juego demostrativo de Ren'Py RhythmBeats](https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest)**, han sido desarrollados en una máquina con las siguientes especificaciones técnicas:
 
 |             | Detalles                                                |
 | ----------- | ------------------------------------------------------- |
@@ -29,13 +29,20 @@ Este sistema de acción rítmica, y el **[Juego demostrativo de Ren'Py RhythmBea
 | **RAM:**    | 8 GB.                                                   |
 | **GPU:**    | Intel UHD Graphics (3.9 de memoria).                    |
 
-Como tal, es un hardware bastante modesto, por lo que no puedo negar que igual experimento caídas de FPS.
-
-Estas especificaciones vendrían siendo el equivalente de los requisitos mínimos para ejecutar el sistema rítmico de forma casi fluida.
+Estas especificaciones vendrían siendo el equivalente de los requisitos mínimos para ejecutar el sistema rítmico de forma casi fluida, aunque en la práctica podría ser incluso menor.
 
 ---
 
 <h3 align="center">3. Consideraciones de rendimiento de Ren'Py RhythmBeats.</h3>
+
+> <p align="left">
+>    <img align="left" src="https://user-images.githubusercontent.com/77955772/143798585-2a612721-a193-4ec0-af5f-811c6bef6c4c.png"/>
+>    <h4>Nota importante:</h4>
+> </p>
+>
+> En las actualizaciones más recientes de este módulo, se han hecho optimizaciones con excelentes resultados, por lo que la información de aquí abajo se puede considerar como obsoleta.
+>
+> De igual forma se mantendrá visible esta información a modo de registro histórico del proyecto.
 
 El apartado que computa las interacciones del jugador funciona de forma fluida, pero la implementación gráfica experimenta caídas de FPS cuando una pista posee demasiadas notas musicales.
 
