@@ -253,13 +253,13 @@ Los "Atributos de datos" se utilizan generalmente para recopilar datos important
 
 Ahora, los métodos que puedes ocupar de la clase `RhythmPlayground()` son los siguientes:
 
-#### 1.1. Método `accuracy_ms()`.
+#### 3.1. Método `accuracy_ms()`.
 
 Este método retorna un `float`, indicando la precisión media del jugador, en milisegundos.
 
 ---
 
-#### 1.1. Método `result_flag()`.
+#### 3.2. Método `result_flag()`.
 
 Este método retorna una cadena expresando el status de finalización de la partida.
 
@@ -269,13 +269,13 @@ Este método retorna una cadena expresando el status de finalización de la part
 
 ---
 
-#### 1.2. Método `is_running()`.
+#### 3.3. Método `is_running()`.
 
 Este método retorna `True` si el mapa aún se está ejecutando. En el caso contrario, retorna `False` si se recorrieron todas las notas del Beatmap.
 
 ---
 
-<h3 align="center">3. Lista de excepciones posibles que podría emitir el módulo.</h3>
+<h3 align="center">4. Lista de excepciones posibles que podría emitir el módulo.</h3>
 
 
 * **Excepción `Beatmap read error: <Error>`:**
