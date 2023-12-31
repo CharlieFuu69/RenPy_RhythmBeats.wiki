@@ -2,7 +2,7 @@
 
 [doc-section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3
 [doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5
-[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.02.1b_module
+[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.07.0b_module
 [rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
 
 <p align="center">
@@ -13,11 +13,11 @@
 
 En esta sección encontrarás toda la información que necesitas para implementar el sistema de acción rítmica en tu juego, basándonos en la información proporcionada en la **[Sección 3][doc-section-03]** de esta documentación.
 
-Se garantiza que el código presente en este tutorial (y el código del módulo) **funcionan en Ren'Py v7.3.x hasta v7.4.11**. No se garantiza que funcione correctamente en versiones más antiguas ya que no ha sido probado.
+Se garantiza que el código presente en este tutorial (y el código del módulo) **funcionan en Ren'Py v7.3.x hasta v7.4.11**. No se garantiza que funcione correctamente en versiones más antiguas o más recientes ya que no ha sido probado.
 
 > _**Nota:** Se recomienda que primero <ins>**hagas un proyecto vacío de Ren'Py antes de implementar definitivamente.**</ins>_
 
-Antes de que continúes, asegúrate de descargar el **[Módulo de Ren'Py RhythmBeats!][rbs-module]** en tu PC, pues de otro modo será imposible implementar esto XD.
+Antes de que continúes, asegúrate de descargar el **[Kit de desarrollo de Ren'Py RhythmBeats!][rbs-module]** en tu PC, pues de otro modo será imposible implementar esto XD.
 
 Recuerda que los beatmaps **<u>se crean manualmente</u>**. Los tutoriales y recursos para empezar a crear beatmaps están en la **[Sección 5][doc-section-05]**.
 
@@ -27,18 +27,18 @@ Sin más que decir, ¡vamos a ver cómo debes implementar el sistema rítmico en
 
 <h3 align="center">1. Cargando el módulo en el juego.</h3>
 
-Para cargar el módulo debes colocar el código compilado `rhythmbeats.rpymc`, dentro de la carpeta `/game` de tu proyecto. Luego, debes hacer uso de la función `renpy.load_module()` de la siguiente forma:
+Para cargar el módulo debes colocar el código compilado `rbs_plugin.rpymc`, dentro de la carpeta `/game` de tu proyecto. Luego, debes hacer uso de la función `renpy.load_module()` de la siguiente forma:
 
 ```renpy
 init python:
-    renpy.load_module("rhythmbeats")
+    renpy.load_module("rbs_plugin")
 ```
 
 Solo debes poner el nombre del archivo, sin la extensión `.rpymc`. En caso de que lo quieras colocar en alguna subcarpeta, la forma correcta sería:
 
 ```renpy
 init python:
-    renpy.load_module("subcarpeta/rhythmbeats")
+    renpy.load_module("subfolder/rbs_plugin")
 ```
 
 ---
@@ -47,7 +47,7 @@ init python:
 
 Ahora, viene la parte donde crearás una UI simple para jugar alguna canción.
 
-En primer lugar, debes tener una imagen para representar las notas en la pantalla, como por ejemplo, la imagen que se usa en el **[juego demostrativo de Ren'Py RhythmBeats!][rbs-latest]**:
+En primer lugar, debes tener una imagen para representar las notas en la pantalla, como por ejemplo, la imagen que se usa en el **[juego demostrativo][rbs-latest]**:
 
 <p align="center"><img src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/docs/img/doc_image_05.png"/></p>
 <h6 align = "center"> <i>Imagen: Nota musical utilizada en el juego demostrativo (128x128).</i> </h6>
@@ -56,6 +56,9 @@ Por otro lado, el renderizador de notas musicales que posee el sistema de acció
 
 <p align="center"><img width="70%" height="70%" src="https://github.com/CharlieFuu69/RenPy_RhythmBeats/blob/main/src/rhythmbeats-game/game/coregame/ui/overlay/ui_overlay_note_lane.png"/></p>
 <h6 align = "center"> <i>Imagen: Guía de cascada utilizada en el juego demostrativo de Ren'Py RhythmBeats (1280x720).".</i> </h6>
+
+
+> _**[NOTA]:** Ambas imágenes están incluidas en el paquete ZIP del **[Kit de desarrollo de Ren'Py RhythmBeats!][rbs-module]**._
 
 Para hacer las cosas más fáciles, puedes definir estas dos imágenes en Ren'Py de esta forma:
 
@@ -84,11 +87,11 @@ screen note_waterfall():
 
     add "my_note_lane"
 
-    add rhythm.map_mgr ## Ejecución del mapa y cómputo de interacciones
-    add rhythm.waterfall_mgr ## Renderización del Waterfall
+    add my_instance.map_mgr ## Ejecución del mapa y cómputo de interacciones
+    add my_instance.waterfall_mgr ## Renderización del Waterfall
 ```
 
-Este método es en esencia el mismo que utiliza el juego demostrativo de **Ren'Py RhythmBeats!** para mostrar las notas en la pantalla.
+Este método es en esencia, el mismo que utiliza el juego demostrativo para mostrar las notas en la pantalla.
 
 Podemos desglosar el código anterior de la siguiente manera:
 
@@ -119,12 +122,12 @@ screen stage_hud():
             ## Cuadro vertical de estadísticas
             vbox:
                 pos(0.1, 0.1)
-                text "Notas acertadas: %s" % (my_instance.perfect + my_instance.great)
-                text "Notas fallidas: %s" % my_instance.miss
-                text "Combo: %s" % my_instance.combo
+                text "Matched notes: %s" % (my_instance.perfect + my_instance.great)
+                text "Miss notes: [my_instance.miss]"
+                text "Combo: [my_instance.combo]"
 
             ## Esto muestra el juicio actual
-            add DynamicDisplayable(my_instance.judgement_display) align(0.5, 0.76)
+            add my_instance.judgement_dsp align(0.5, 0.76)
 
         ## Alto ahí capo. Ya has fallado demasiadas notas XD
         else:
@@ -148,9 +151,9 @@ init python:
     config.per_frame_screens.append("stage_hud")
 ```
 
-Básicamente en esta screen puedes acceder a los atributos `perfect`, `great`, `miss` y `combo` de la clase `RhythmPlayground()` que se van actualizando a medida que la canción se ejecuta.
+Básicamente en esta screen puedes acceder a los atributos `perfect`, `great`, `miss` y `combo` de la clase `RhythmPlayground()`, los que se van actualizando a medida que la canción se ejecuta.
 
-Dos condicionales evalúan si la partida puede continuar o se detiene. Dentro de la condicional de `my_instance.is_running()` se comprueba si el jugador ha perdido menos de 15 notas. Si falla más de 15 notas, se va para el lobby xD.
+Dos condicionales evalúan si la partida puede continuar o se detiene. Dentro de la condicional de `my_instance.is_running()`, se comprueba con la condicional `my_instance.miss < 15` si el jugador ha perdido menos de 15 notas. Si falla más de 15 notas, se va para el lobby xD.
 
 Por supuesto, la cantidad de notas fallidas admitidas queda a tu criterio =D
 
@@ -177,21 +180,24 @@ label start:
     python:
         ## Instancia de la clase
         my_instance = RhythmPlayground(
-                        fn = "my_beatmap.beat",
-                        displayable = Transform("note_tap", zoom=0.55),
-                        song_file = "audio/bgm_my_song_file.ogg",
-                        offset_map = 0.5,
+                        fn = "bmp_ai_kotoba.beat",
+                        displayable = Transform("note_tap", xysize=(94, 94)),
+                        song_file = "music_ai_kotoba.ogg",
+                        offset_map = 90,
                         offset_game = 0)
-
 ```
 
 Hasta aquí tenemos todo bien.
 
-La clase es instanciada de forma global con algunos valores. Por ejemplo, hemos agregado un archivo hipotético de beatmap que se llama `my_beatmap.beat`, que  está en la carpeta `/game` del juego. También agregamos un displayable que el sistema rítmico utilizará para mostrar cada una de las notas de nuestra canción, seguido del archivo de audio (`song_file`) de la canción que queremos reproducir al jugar.
+> ***[NOTA]:** En este código hemos utilizado el beatmap `bmp_ai_kotoba.beat` y la pista musical `music_ai_kotoba.ogg`, los que puedes encontrar en el **[Kit de desarrollo de Ren'Py RhythmBeats!][rbs-module]**.*
 
-Digamos de que ese beatmap hipotético tenía un desfase. Ahí le cambiamos su `offset_map` a `0.5`, haciendo que el mapa se ejecute con 0.5 segundos de retraso respecto de la canción.
+La clase es instanciada de forma global con algunos valores. Por ejemplo, hemos agregado el beatmap `bmp_ai_kotoba.beat`, que  está en la carpeta `/game` del juego.
 
-Por último mantenemos el `threshold` en su valor por defecto (100 milisegundos), y el juego se ejecutará normalmente ya que el `failsafe` (Modo seguro) es `False`.
+También agregamos un displayable que el sistema rítmico utilizará para mostrar cada una de las notas de nuestra canción, seguido del archivo de audio (`song_file`) de la canción que queremos reproducir al jugar.
+
+En cuanto a compensaciones, ese beatmap posee un desfase de 90 milisegundos, por lo que colocamos `offset_map = 90`.
+
+Por último, mantenemos el `threshold` en su valor por defecto (100 milisegundos), y el juego se ejecutará normalmente ya que el `failsafe` (Modo seguro) es `False`.
 
 ---
 
@@ -206,7 +212,7 @@ show screen stage_hud ## Muestra el HUD de la partida
 call screen note_waterfall ## Muestra la cascada de notas
 ```
 
-En este caso, primero mostramos la screen `stage_hud` que se encarga de mostrar las estadísticas básicas de juego, y por último mostramos la screen `note_waterfall` que se encarga de mostrar la cascada de notas.
+Primero, mostramos la screen `stage_hud` que se encarga de mostrar las estadísticas básicas de juego, y por último mostramos la screen `note_waterfall` que se encarga de mostrar la cascada de notas.
 
 ---
 
@@ -234,6 +240,7 @@ label stage_cleared:
 label stage_failed:
     hide screen stage_hud
     hide screen note_waterfall
+    stop music
 
     "Oh no. ¡Se te escaparon 15 notas! Has fallado =("
 
@@ -248,7 +255,7 @@ Dicho esto, entonces el label llamado `stage_cleared` se usa cuando el jugador t
 
 Por otro lado tenemos al label llamado `stage_failed`, que este se ejecuta cuando el jugador falló 15 notas durante la partida. En síntesis, cuando el jugador haya fallado 15 notas, la partida se detendrá incluso si aún no terminaba la canción.
 
-Por último al finalizar en estos labels, la instancia actual es eliminada mediante `$ del`, lo que es útil para que el sistema rítmico inicie en limpio nuevamente y puedas usarlo en una nueva canción.
+Para finalizar, la instancia actual es eliminada mediante `$ del`, lo que es útil para que el sistema rítmico inicie en limpio nuevamente y puedas usarlo en una nueva canción.
 
 ---
 
@@ -263,7 +270,7 @@ Para probarlo en un proyecto vacío, reemplaza todo el contenido del archivo `sc
 
 ## Cargar el módulo
 init python:
-    renpy.load_module("rhythmbeats")
+    renpy.load_module("rbs_plugin")
 
 
 ## ----------------------------------------------------------------- ##
@@ -285,8 +292,8 @@ screen note_waterfall():
 
     add "my_note_lane"
 
-    add rhythm.map_mgr ## Ejecución del mapa y cómputo de interacciones
-    add rhythm.waterfall_mgr ## Renderización del Waterfall
+    add my_instance.map_mgr ## Ejecución del mapa y cómputo de interacciones
+    add my_instance.waterfall_mgr ## Renderización del Waterfall
 
 
 ## HUD de la partida
@@ -302,12 +309,12 @@ screen stage_hud():
             ## Cuadro vertical de estadísticas
             vbox:
                 pos(0.1, 0.1)
-                text "Notas acertadas: %s" % (my_instance.perfect + my_instance.great)
-                text "Notas fallidas: %s" % my_instance.miss
-                text "Combo: %s" % my_instance.combo
+                text "Matched notes: %s" % (my_instance.perfect + my_instance.great)
+                text "Miss notes: [my_instance.miss]"
+                text "Combo: [my_instance.combo]"
 
             ## Esto muestra el juicio actual
-            add DynamicDisplayable(my_instance.judgement_display) align(0.5, 0.76)
+            add my_instance.judgement_dsp align(0.5, 0.76)
 
         ## Alto ahí capo. Ya has fallado demasiadas notas XD
         else:
@@ -340,10 +347,10 @@ label start:
     python:
         ## Instancia de la clase
         my_instance = RhythmPlayground(
-                        fn = "my_beatmap.beat",
-                        displayable = Transform("note_tap", zoom=0.55),
-                        song_file = "audio/bgm_my_song_file.ogg",
-                        offset_map = 0.5,
+                        fn = "bmp_ai_kotoba.beat",
+                        displayable = Transform("note_tap", xysize=(94, 94)),
+                        song_file = "music_ai_kotoba.ogg",
+                        offset_map = 90,
                         offset_game = 0)
 
     ## Ejecución del juego
@@ -366,6 +373,7 @@ label stage_cleared:
 label stage_failed:
     hide screen stage_hud
     hide screen note_waterfall
+    stop music
 
     "Oh no. ¡Se te escaparon 15 notas! Has fallado =("
 
