@@ -27,13 +27,15 @@
 <!-- Sección 3 -->
 [section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3
 
-[section-03_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#1-clase-rhythmplaygroundfn-displayable-song_file-offset_map00-offset_game0-threshold100-max_score1000-failsafefalse
-[section-03_1-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#11-m%C3%A9todo-load
-[section-03_1-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#12-m%C3%A9todo-beatmap_object
-[section-03_1-3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#13-m%C3%A9todo-accuracy_rate
-[section-03_1-4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#14-m%C3%A9todo-is_running
-[section-03_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#2-atributos-editables-de-la-clase
-[section-03_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#3-atributos-de-solo-lectura-de-la-clase
+[section-03_1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#1-clase-rhythmplaygroundfn-displayable-song_file-kwargs
+[section-03_2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#2-atributos-%C3%BAtiles-de-la-clase
+[section-03_2-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#21-atributos-de-gr%C3%A1ficos-displayables
+[section-03_2-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#22-atributos-de-datos-de-la-partida
+[section-03_3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#3-m%C3%A9todos-de-la-clase-que-puedes-utilizar
+[section-03_3-1]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#31-m%C3%A9todo-accuracy_ms
+[section-03_3-2]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#32-m%C3%A9todo-result_flag
+[section-03_3-3]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#33-m%C3%A9todo-is_running
+[section-03_4]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3#4-lista-de-excepciones-posibles-que-podr%C3%ADa-emitir-el-m%C3%B3dulo
 
 <!-- Sección 4 -->
 [section-04]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-4
@@ -93,12 +95,14 @@
 
 #### [Sección 3: Documentación para programadores.][section-03]
 > * **[1. Clase `RhythmPlayground()`][section-03_1]**
->     - [1.1. Método `load()`][section-03_1-1]
->     - [1.2. Método `beatmap_object()`][section-03_1-2]
->     - [1.3. Método `accuracy_rate()`][section-03_1-3]
->     - [1.4. Método `is_running()`][section-03_1-4]
-> * **[2. Atributos editables de la clase.][section-03_2]**
-> * **[3. Atributos de solo lectura de la clase.][section-03_3]**
+> * **[2. Atributos útiles de la clase.][section-03_2]**
+>     - [2.1. Atributos de gráficos (displayables).][section-03_2-1]
+>     - [2.2. Atributos de datos de la partida.][section-03_2-2]
+> * **[3. Métodos de la clase que puedes utilizar.][section-03_3]**
+>     - [3.1. Método `accuracy_ms()`.][section-03_3-1]
+>     - [3.2. Método `result_flag()`.][section-03_3-2]
+>     - [3.3. Método `is_running()`.][section-03_3-3]
+> * **[4. Lista de excepciones posibles que podría emitir el módulo.][section-03_4]**
 
 #### [Sección 4: Tutorial de implementación.][section-04]
 > * **[1. Cargando el módulo en el juego.][section-04_1]**
