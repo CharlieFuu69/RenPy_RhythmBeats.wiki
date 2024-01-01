@@ -27,7 +27,7 @@ En esta wiki encontrarás toda la información que necesitas para implementar el
 
 <h4 align = "center"> ¿Eres jugador de "Ren'Py RhythmBeats Game"? </h4>
 <h5 align = "center">
-    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Secci%C3%B3n-1"> Ver las Preguntas Frecuentes (FAQ) </a>
+    <a href="https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ"> Ver las Preguntas Frecuentes (FAQ) </a>
 </h5>
 
 <h4 align = "center"> ¿Eres desarrollador/programador y usas Ren'Py? </h4>
