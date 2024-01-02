@@ -2,7 +2,7 @@
 
 [doc-section-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-3
 [doc-section-05]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/Section-5
-[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.07.0b_module
+[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.07.1b_module
 [rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
 
 <p align="center">
