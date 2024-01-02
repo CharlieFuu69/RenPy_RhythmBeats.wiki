@@ -1,6 +1,6 @@
 <!-- Hipervínculos -->
 [repo-home]: https://github.com/CharlieFuu69/RenPy_RhythmBeats
-[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.07.0b_module
+[rbs-module]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/tag/v1.07.1b_module
 [rbs-latest]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/releases/latest
 [discussions]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/discussions/categories/general
 
@@ -86,11 +86,11 @@ Aquí abajo he creado un tutorial que te puede ayudar a usarlo.
 
 * **Paso 1:**
   
-  Descarga el Kit de desarrollo de Ren'Py RhythmBeats! desde el **[Pre-Lanzamiento v1.07.0b][rbs-module]**.
+  Descarga el Kit de desarrollo de Ren'Py RhythmBeats! desde el **[Pre-Lanzamiento v1.07.1b][rbs-module]**.
 
 * **Paso 2:**
   
-  Después de descargar el archivo `RhythmBeats_Kit_v1.07.0b_rev1.zip`, extrae su contenido en una carpeta que te sea accesible.
+  Después de descargar el archivo `RBS_Beatmapping_Tools.zip`, extrae su contenido en una carpeta que te sea accesible.
 
   > <img width="70%" height="70%" src="https://user-images.githubusercontent.com/77955772/224456535-8fcf5c30-9c71-4af5-be68-0d6d6428c209.png">
 
